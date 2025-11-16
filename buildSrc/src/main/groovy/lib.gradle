@@ -24,6 +24,6 @@ repositories {
     mavenCentral()
 }
 
-clean.doLast {
+clean {
     delete("$projectDir/out")
 }
