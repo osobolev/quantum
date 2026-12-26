@@ -4,12 +4,12 @@ plugins {
 
 java {
     toolchain {
-        languageVersion = JavaLanguageVersion.of(8)
+        languageVersion = JavaLanguageVersion.of(17)
     }
-    sourceCompatibility = JavaVersion.VERSION_1_8
 }
 
 compileJava {
+    options.release = 8
     options.encoding = "UTF-8"
     options.compilerArgs.add("-Xlint:all,-cast,-serial")
 }
